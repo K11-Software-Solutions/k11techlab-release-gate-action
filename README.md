@@ -120,6 +120,8 @@ More: [`examples/`](examples) (single job, tag releases with sign-off, monorepo)
 ## The release policy
 
 > All K11 QA tools keep their settings, baselines and reports in `.qa-mcp/`. [What each file is for, and what to commit](https://github.com/K11-Software-Solutions/k11techlab-release-gate-mcp/blob/main/docs/qa-mcp-folder.md).
+>
+> 📖 The free K11 QA manual, *Release Readiness Agent: Shipping with Evidence*, covers this in [Chapter 15: In CI with the GitHub Action](https://k11-software-solutions.github.io/k11techlab-qa-manual/part3/15-action/).
 
 `.qa-mcp/release-policy.yaml` says which evidence is required, how fresh it must be, who signs off, and what each
 finding means. Start with `pipx run k11-release-gate-mcp init`. The same evidence and policy always give the same
